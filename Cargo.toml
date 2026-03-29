@@ -1,0 +1,8 @@
+[package]
+name = "downforce-calculator"
+version = "1.0.0"
+authors = ["John Wiver Covizzi <johnwiver10@gmail.com>"]
+edition = "2021"
+description = "Calculadora de performance aerodinâmica e downforce para circuitos de corrida."
+
+[dependencies]
